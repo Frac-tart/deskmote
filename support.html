@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="ja" data-type="software">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>サポート | Deskmote</title>
+  <meta name="description" content="Deskmote のインストール、権限の設定、iPhone の登録、接続できないときの確認方法を案内します。">
+  <meta name="site-kind" content="software">
+  <meta name="page-type" content="software">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="サポート | Deskmote">
+  <meta property="og:description" content="Deskmote のインストール、権限の設定、iPhone の登録、接続できないときの確認方法を案内します。">
+  <meta property="og:image" content="assets/icon.png">
+  <link rel="icon" href="assets/icon.png" type="image/png">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">本文へ移動</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html"><img src="assets/icon.png" width="128" height="128" alt="">Deskmote</a>
+      <nav aria-label="メインメニュー">
+        <a href="index.html#setup">始め方</a>
+        <a href="support.html" aria-current="page">サポート</a>
+      </nav>
+    </div>
+  </header>
+<main id="main" class="wrap document" tabindex="-1">
+  <article>
+    <h1>サポート</h1>
+    <nav class="jump-links" aria-label="このページの目次">
+      <a href="#setup">始め方</a>
+      <a href="#register">登録</a>
+      <a href="#permissions">Macの権限</a>
+      <a href="#troubleshooting">接続の確認</a>
+      <a href="#remove">登録の解除</a>
+      <a href="#contact">お問い合わせ</a>
+    </nav>
+
+    <section id="setup">
+      <h2>始め方</h2>
+      <ol>
+        <li>macOS 15 以降の Mac に <a href="https://github.com/Frac-tart/deskmote/releases/latest/download/DeskmoteHost.dmg">Deskmote Host の DMG</a> をダウンロードします。DMG を開いてアプリを「アプリケーション」に移し、起動します。</li>
+        <li>Host の設定で<a href="#permissions">画面収録とアクセシビリティ</a>を許可します。</li>
+        <li>Mac に <a href="https://tailscale.com/download/mac">Tailscale</a> を入れ、ログインします。iPhone で Deskmote を開き、「Tailscaleに接続する」を押して、Mac と同じ Tailscale ネットワークにつなぎます。</li>
+      </ol>
+    </section>
+
+    <section id="register">
+      <h2>iPhoneを登録する</h2>
+      <ol>
+        <li>Mac で Deskmote Host の設定を開き、「iPhone を追加」を押します。</li>
+        <li>3分以内に、iPhone の「接続先」で操作したい Mac を選びます。</li>
+        <li>iPhone に表示された6桁の番号を Mac の入力欄に入力します。</li>
+        <li>Mac に「登録しました」と表示されたことを確認して、iPhone で「はい」を押します。次回からは「接続先」で登録済みの Mac を選んで接続できます。</li>
+      </ol>
+      <div class="screen-pair">
+        <img class="phone" src="assets/hosts.png" width="660" height="1434" alt="iPhone の接続先一覧に Mac が表示された画面" loading="lazy">
+        <img class="phone" src="assets/pair.png" width="660" height="1434" alt="Mac に入力する6桁の番号が iPhone に表示された画面" loading="lazy">
+      </div>
+    </section>
+
+    <section id="permissions">
+      <h2>Macの権限を許可する</h2>
+      <p>Deskmote Host の設定を開き、「権限」にある「システム設定を開く」を押します。macOS の「プライバシーとセキュリティ」で、次の2つを Deskmote Host に許可します。</p>
+      <dl class="gestures">
+        <div><dt>画面収録</dt><dd>Mac の画面を iPhone に映すために使います。</dd></div>
+        <div><dt>アクセシビリティ</dt><dd>iPhone からポインタやキーボードを操作するために使います。</dd></div>
+      </dl>
+      <p>macOS からアプリを開き直すよう案内されたら、Deskmote Host を開き直してください。</p>
+    </section>
+
+    <section id="troubleshooting">
+      <h2>つながらないとき</h2>
+      <ul>
+        <li>Mac の電源が入っていてスリープしておらず、Deskmote Host が起動していることを確認します。</li>
+        <li>Mac の Tailscale と iPhone の Deskmote が同じ Tailscale ネットワークにつながっていることを確認します。</li>
+        <li>番号が違うか、登録の受付が終了した場合は、Mac で「iPhone を追加」をもう一度押します。</li>
+        <li>映像が出ないときは画面収録、ポインタやキーで操作できないときはアクセシビリティの許可を確認します。パスワードの入力画面など、macOS が保護している画面では操作できないことがあります。</li>
+      </ul>
+    </section>
+
+    <section id="remove">
+      <h2>登録を解除する</h2>
+      <p>Mac で Deskmote Host の設定を開きます。「登録済みの iPhone」で対象の端末の「登録を解除」を押し、確認画面で「解除」を押します。その iPhone で再び接続するには登録が必要です。</p>
+      <p>iPhone 側の一覧からも消す場合は、Deskmote の「設定」にある「登録済みのパソコン」で対象の Mac の「削除」を押します。</p>
+    </section>
+
+    <section id="contact">
+      <h2>お問い合わせ</h2>
+      <p>iPhone と Mac の機種、OS とアプリのバージョン、問題が起きた操作をメールでお知らせください。パスワードや登録番号は書かないでください。</p>
+      <a href="mailto:fractal.tart@gmail.com">fractal.tart@gmail.com</a>
+    </section>
+  </article>
+</main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <nav aria-label="関連ページ">
+        <a href="support.html">サポート</a>
+        <a href="terms.html">利用規約</a>
+        <a href="privacy.html">プライバシーポリシー</a>
+        <a href="licenses.html">ライセンス</a>
+      </nav>
+      <p>Tailscale は Tailscale Inc. の商標です。Mac と iPhone は Apple Inc. の商標です。開発者は両社と提携していません。</p>
+    </div>
+  </footer>
+</body>
+</html>

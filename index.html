@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ja" data-type="software">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>iPhone から自宅の Mac を操作 | Deskmote</title>
+  <meta name="description" content="Deskmote は Mac の画面を iPhone に映し、縦に持ったままトラックパッドやキーボードで操作できるアプリです。">
+  <meta name="site-kind" content="software">
+  <meta name="page-type" content="software">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="iPhone から自宅の Mac を操作 | Deskmote">
+  <meta property="og:description" content="Deskmote は Mac の画面を iPhone に映し、縦に持ったままトラックパッドやキーボードで操作できるアプリです。">
+  <meta property="og:image" content="assets/control.png">
+  <link rel="icon" href="assets/icon.png" type="image/png">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">本文へ移動</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html"><img src="assets/icon.png" width="128" height="128" alt="">Deskmote</a>
+      <nav aria-label="メインメニュー">
+        <a href="index.html#setup">始め方</a>
+        <a href="support.html">サポート</a>
+      </nav>
+    </div>
+  </header>
+<main id="main" tabindex="-1">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-layout">
+      <div class="hero-copy">
+        <h1 id="hero-title">iPhoneから、<br>自宅のMacを操作。</h1>
+        <p class="lead">Deskmote は、iPhone の上部に Mac の画面を映し、下部をトラックパッドにします。縦に持ったまま、クリックや文字入力ができます。</p>
+        <div class="actions">
+          <a class="button primary" href="https://github.com/Frac-tart/deskmote/releases/latest/download/DeskmoteHost.dmg">Mac用のDMGをダウンロード</a>
+          <span class="button pending" data-pending="appstore">App Store で近日公開</span>
+        </div>
+        <p class="availability">Deskmote Host は macOS 15 以降に対応しています。<br>Windows は準備中です。</p>
+      </div>
+      <figure class="showcase" data-visual>
+        <img class="phone" src="assets/control.png" width="660" height="1434" alt="iPhoneの上にMacの画面が映り、下にトラックパッドがあるDeskmoteの画面" fetchpriority="high">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="controls" aria-labelledby="controls-title">
+    <div class="wrap split">
+      <div class="section-copy">
+        <h2 id="controls-title">指で操作し、<wbr>キーボードで入力できます</h2>
+        <p>Mac で専用アプリの Deskmote Host が動くので、iPhone から普段のトラックパッドと同じように操作できます。</p>
+        <dl class="gestures">
+          <div><dt>1本指でなぞる</dt><dd>ポインタを移動</dd></div>
+          <div><dt>タップ／ダブルタップ</dt><dd>クリック／ダブルクリック</dd></div>
+          <div><dt>2本指でタップ</dt><dd>右クリック</dd></div>
+          <div><dt>2本指でなぞる</dt><dd>スクロール</dd></div>
+          <div><dt>画面をピンチ</dt><dd>見ている場所を拡大</dd></div>
+        </dl>
+        <p>Mac の入力欄をクリックすると、トラックパッドの場所にキーボードが表示されます。日本語も入力できます。</p>
+      </div>
+      <figure class="showcase quiet" data-visual>
+        <img class="phone" src="assets/keyboard.png" width="660" height="1434" alt="検索欄をクリックし、iPhoneの日本語キーボードが表示された画面" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <section class="connection section" id="connection" aria-labelledby="connection-title">
+    <div class="wrap connection-layout">
+      <div class="section-copy">
+        <h2 id="connection-title">外出先からも<wbr>Macにつながります</h2>
+        <p>Deskmote は Tailscale の接続機能を内蔵しています。iPhone の Deskmote と Mac の Tailscale を同じネットワークにつなぐと、外出先からも登録済みの Mac に接続できます。iPhone に Tailscale の公式アプリを入れる必要はありません。</p>
+        <p>Mac の画面と操作は、iPhone と Mac の間で暗号化してやり取りされます。</p>
+      </div>
+      <div class="connection-figure" aria-hidden="true">
+        <span>iPhone</span><i></i><span>Mac</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="setup" aria-labelledby="setup-title">
+    <div class="wrap">
+      <h2 id="setup-title">使い始めるまでの3ステップ</h2>
+      <ol class="steps">
+        <li><h3>Macを準備する</h3><p>Deskmote Host をインストールし、画面収録とアクセシビリティを許可します。</p></li>
+        <li><h3>Tailscaleにつなぐ</h3><p>Mac の Tailscale と iPhone の Deskmote を同じ Tailscale ネットワークにつなぎます。</p></li>
+        <li><h3>6桁の番号で登録する</h3><p>Mac で「iPhone を追加」を押します。iPhone で Mac を選び、表示された番号を Mac に入力します。</p></li>
+      </ol>
+      <a class="button secondary" href="support.html#setup">設定と登録の手順を見る</a>
+    </div>
+  </section>
+
+  <section class="host section" id="host" aria-labelledby="host-title">
+    <div class="wrap host-layout">
+      <div class="section-copy">
+        <h2 id="host-title">Deskmote Host</h2>
+        <p>iPhone アプリは無料で、広告やアプリ内課金はありません。Mac 側の Deskmote Host は、無料のオープンソースアプリです。ソースコードは <a href="https://github.com/Frac-tart/deskmote">GitHub</a> で公開しています。Mac を操作するには、Host を起動したままにしてください。</p>
+      </div>
+      <a class="button primary" href="https://github.com/Frac-tart/deskmote/releases/latest/download/DeskmoteHost.dmg">Mac用のDMGをダウンロード</a>
+    </div>
+  </section>
+</main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <nav aria-label="関連ページ">
+        <a href="support.html">サポート</a>
+        <a href="terms.html">利用規約</a>
+        <a href="privacy.html">プライバシーポリシー</a>
+        <a href="licenses.html">ライセンス</a>
+      </nav>
+      <p>Tailscale は Tailscale Inc. の商標です。Mac と iPhone は Apple Inc. の商標です。開発者は両社と提携していません。</p>
+    </div>
+  </footer>
+</body>
+</html>

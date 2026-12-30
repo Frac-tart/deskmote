@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ja" data-type="software">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <script>
+    // GitHub Pages serves this file at the missing URL, including nested paths.
+    const parts = location.pathname.split("/");
+    if (location.protocol !== "file:" && parts[1] === "deskmote" && parts.length > 3) {
+      const base = document.createElement("base");
+      base.href = "../".repeat(parts.length - 3);
+      document.head.append(base);
+      document.addEventListener("DOMContentLoaded", () => {
+        document.querySelector(".skip-link").href = location.pathname + location.search + "#main";
+      });
+    }
+  </script>
+  <title>ページが見つかりません | Deskmote</title>
+  <meta name="description" content="指定された Deskmote のページが見つかりませんでした。">
+  <meta name="site-kind" content="software">
+  <meta name="page-type" content="software">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ページが見つかりません | Deskmote">
+  <meta property="og:description" content="指定された Deskmote のページが見つかりませんでした。">
+  <meta property="og:image" content="assets/icon.png">
+  <link rel="icon" href="assets/icon.png" type="image/png">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">本文へ移動</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html"><img src="assets/icon.png" width="128" height="128" alt="">Deskmote</a>
+      <nav aria-label="メインメニュー">
+        <a href="index.html#setup">始め方</a>
+        <a href="support.html">サポート</a>
+      </nav>
+    </div>
+  </header>
+<main id="main" class="wrap document" tabindex="-1">
+  <article>
+    <h1>ページが見つかりません</h1>
+    <p>アドレスを確認するか、トップページからお探しください。</p>
+    <a class="button primary" href="index.html">トップページに戻る</a>
+  </article>
+</main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <nav aria-label="関連ページ">
+        <a href="support.html">サポート</a>
+        <a href="terms.html">利用規約</a>
+        <a href="privacy.html">プライバシーポリシー</a>
+        <a href="licenses.html">ライセンス</a>
+      </nav>
+      <p>Tailscale は Tailscale Inc. の商標です。Mac と iPhone は Apple Inc. の商標です。開発者は両社と提携していません。</p>
+    </div>
+  </footer>
+</body>
+</html>
