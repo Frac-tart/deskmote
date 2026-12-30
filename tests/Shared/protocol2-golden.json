@@ -1,0 +1,43 @@
+{
+  "cases" : [
+    {
+      "clientProof" : "f9d45d44dd7347bed54d8ce5ed0c40a81f53f7c2f84022d398fce411c39c8cac",
+      "clientToHost" : "10dbe9651c681a2b490279b5e13e768274c831e8a4fc655a6b6a7afdbf9aea4c",
+      "code" : "895456",
+      "hostProof" : "a3b18df7d6efb1cbe6c2d7b16d4a36e96ae3d5c249607adac990cb0d8cbaf69e",
+      "hostToClient" : "0ede3ce74e9644f17984f337cf71335b68d37e4bf1181b08e541d769f3779791",
+      "mode" : "auth",
+      "registration" : "3707869875d2be56b99ccae63adaf89c2abeb069245b6a3868f378f19af5bde6",
+      "sealedClientFrames" : [
+        "00000019036811deaba2dc611bf1fad224606ebe52a0c8d959e64c8933",
+        "0000001903245fe2f0fc66d1efa93410eb302224bb489f2384210e0ab4"
+      ],
+      "transcript" : "80d7f36966758552bb63fa5b5de1f74ddcb18812b61133341a666dff9e4b758d"
+    },
+    {
+      "clientProof" : "03d8dbc81134060580139c1a1713e80de9f367b4efd8c4a0ebd23553017c23f8",
+      "clientToHost" : "60b10294f8c180e3aa13ad9b6a5740641055ec13f77984767ecf8a92538e68c6",
+      "code" : "075680",
+      "hostProof" : "22cb8732bcd5bc316503cf84f0fa824f960a7db054780a473af0a1eeea2a0ebf",
+      "hostToClient" : "207b55d25f35815b80011652c0ad58b08a02531f95eecdb44498dd99673c668a",
+      "mode" : "pair",
+      "registration" : "140b731e0675b911fae0a79b32da85524237bc8ee1b8bcc61a0ae3a83a8d0a65",
+      "sealedClientFrames" : [
+        "000000190399533cb8957966dedbaabf7df517efd38959a4056fd6b9d1",
+        "000000190348f639a669ed3933c51b9eb1232df4003efdde7527c4d4cc"
+      ],
+      "transcript" : "e77adb602f86cc12373c70e1f9e78723f8163089db19a1635a3005fd2ef5b084"
+    }
+  ],
+  "clientKey" : "07a37cbc142093c8b755dc1b10e86cb426374ad16aa853ed0bdfc0b2b86d1c7c",
+  "clientNonce" : "c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1",
+  "clientSecret" : "0102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f20",
+  "commit" : "31b1faf713b4f6f0f0a9c6f3b9a2c7f2b9fb679d869c1c58f5e7f259db640573",
+  "framePlaintexts" : [
+    "frame 0",
+    "frame 1"
+  ],
+  "hostKey" : "5714769d116bf76436ae74bc793d2c30ad1903c59ac5273805c7e2698b410c36",
+  "hostNonce" : "a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7",
+  "hostSecret" : "65666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f8081828384"
+}

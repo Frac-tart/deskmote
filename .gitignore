@@ -1,0 +1,6 @@
+.DS_Store
+/DeskmoteHost.xcodeproj
+/target
+/src/HostWin/target
+/build
+xcuserdata

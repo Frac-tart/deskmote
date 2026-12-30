@@ -1,0 +1,59 @@
+name: DeskmoteHost
+options:
+  deploymentTarget: {macOS: "15.0"}
+  developmentLanguage: ja
+settings:
+  base:
+    HOST_NAME_DISPLAY: "Deskmote Host"
+    SWIFT_VERSION: "6.0"
+    # 自分の開発チームを入れると、画面収録の許可がビルドのたびに消えない
+    DEVELOPMENT_TEAM: ""
+    CODE_SIGN_STYLE: Automatic
+packages:
+  Sparkle: {url: https://github.com/sparkle-project/Sparkle, exactVersion: 2.11.0}
+targets:
+  MacRemoteHost:
+    dependencies:
+      - package: Sparkle
+    type: application
+    platform: macOS
+    sources:
+      - path: src/Host
+        excludes: ["*.entitlements"]
+      - path: src/Shared
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: lab.gin.MacRemoteHost
+        PRODUCT_NAME: "$(HOST_NAME_DISPLAY)"
+        DESKMOTE_SPARKLE_PUBLIC_KEY: ""
+        ENABLE_APP_SANDBOX: NO
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        PRODUCT_MODULE_NAME: MacRemoteHost
+        ENABLE_HARDENED_RUNTIME: YES
+    info:
+      path: src/Host/Info.plist
+      properties:
+        CFBundleDisplayName: "$(HOST_NAME_DISPLAY)"
+        SUFeedURL: https://frac-tart.github.io/deskmote/appcast.xml
+        SUPublicEDKey: "$(DESKMOTE_SPARKLE_PUBLIC_KEY)"
+        SUEnableAutomaticChecks: true
+        SUVerifyUpdateBeforeExtraction: true
+        CFBundleShortVersionString: "1.0.0"
+        CFBundleVersion: "13"
+        LSUIElement: true
+        NSLocalNetworkUsageDescription: iPhone からの接続を受け付けます。
+  MacRemoteHostTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources: [tests/Host, tests/Shared]
+    dependencies:
+      - target: MacRemoteHost
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_HOST: "$(BUILT_PRODUCTS_DIR)/$(HOST_NAME_DISPLAY).app/Contents/MacOS/$(HOST_NAME_DISPLAY)"
+        BUNDLE_LOADER: "$(TEST_HOST)"
+schemes:
+  DeskmoteHost:
+    build: {targets: {MacRemoteHost: all}}
+    test: {targets: [MacRemoteHostTests]}
